@@ -1,0 +1,12 @@
+{
+  "origin": "https://codex-web-bridge.example.com",
+  "deviceId": "workstation-1",
+  "threadId": "00000000-0000-4000-8000-000000000001",
+  "allowedModels": ["replace-with-local-model-id"],
+  "windowsUserSid": "S-1-5-21-0000000000-0000000000-0000000000-1001",
+  "projectRoot": "C:/work/my-project",
+  "codexHome": "C:/Users/example/.codex",
+  "codexExecutable": "C:/path/to/codex.exe",
+  "stateDirectory": "C:/Users/example/AppData/Local/codex-web-bridge/my-project",
+  "enableDispatch": false
+}

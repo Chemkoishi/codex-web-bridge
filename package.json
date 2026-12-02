@@ -1,0 +1,23 @@
+{
+  "name": "codex-web-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A private MCP queue for supervising an existing Windows Codex session from ChatGPT.",
+  "engines": { "node": ">=24.12.0" },
+  "scripts": {
+    "agent": "node --use-env-proxy agent/cli.mjs",
+    "test": "node --test",
+    "build": "wrangler deploy --dry-run --config wrangler.example.jsonc --outdir dist"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.4.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261129.0-beta",
+    "wrangler": "4.170.0"
+  }
+}

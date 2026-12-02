@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars*
+.env*
+wrangler.jsonc
+agent.json
+*.sqlite*
+*.dpapi
+*.log

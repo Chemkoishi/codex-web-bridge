@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "codex-web-bridge",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-02",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "vars": {
+    "PUBLIC_ORIGIN": "https://codex-web-bridge.example.com",
+    "THREAD_ID": "00000000-0000-4000-8000-000000000001",
+    "DEVICE_ID": "workstation-1",
+    "ALLOWED_MODELS": "[\"replace-with-local-model-id\"]"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "codex-web-bridge",
+      "database_id": "00000000-0000-4000-8000-000000000002",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV", "id": "00000000000000000000000000000003" }
+  ]
+}
